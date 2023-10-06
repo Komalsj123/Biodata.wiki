@@ -1,7 +1,7 @@
 # BIODATA
 Name : Komal S Jainar
 Address: Terdal Bagalkot
-Email: 01fe23bec298@kletevh.ac.in
+Email: 01fe23bec298@kletech.ac.in
 Interest: Reading Books, Playing 
           Chess
 Special skills: Trying to find new 
